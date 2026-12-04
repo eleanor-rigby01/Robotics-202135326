@@ -21,7 +21,32 @@ class LidarMapper(Node):
         self.points = []
 
     def scan_callback(self, msg: LaserScan):
-        ...
+        for i in range(len(msg.ranges)):
+            distance = msg.ranges[i]
+
+            if not math.isfinite(distance):
+                continue
+
+            angle = msg.angle_min + i * msg.angle_increment
+
+            x = distance * math.cos(angle)
+            y = distance * math.sin(angle)
+            z = 0.0
+
+            point = PointStamped()
+            point.header.frame_id = msg.header.frame_id
+            point.header.stamp = msg.header.stamp
+
+            point.point.x = x
+            point.point.y = y
+            point.point.z = z
+
+            try:
+                transformed = self.tf_buffer.transform(point, 'odom')
+                self.points.append(transformed.point)
+
+            except Exception as e:
+                self.get_logger().warn(f"TF not ready: {e}")
 
         self.publish_markers()
 
