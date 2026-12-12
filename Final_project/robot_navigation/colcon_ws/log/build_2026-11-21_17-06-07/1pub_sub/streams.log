@@ -1,0 +1,32 @@
+[0.554s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/src/1pub_sub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1pub_sub build --build-base /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build install --record /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log --install-scripts $base/lib/1pub_sub --single-version-externally-managed install_data
+[0.725s] running egg_info
+[0.725s] creating ../../build/1pub_sub/1pub_sub.egg-info
+[0.736s] writing ../../build/1pub_sub/1pub_sub.egg-info/PKG-INFO
+[0.737s] writing dependency_links to ../../build/1pub_sub/1pub_sub.egg-info/dependency_links.txt
+[0.737s] writing requirements to ../../build/1pub_sub/1pub_sub.egg-info/requires.txt
+[0.737s] writing top-level names to ../../build/1pub_sub/1pub_sub.egg-info/top_level.txt
+[0.737s] writing manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[0.759s] reading manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[0.760s] writing manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[0.760s] running build
+[0.760s] running build_py
+[0.760s] creating /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build
+[0.760s] creating /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib
+[0.760s] creating /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub
+[0.761s] copying 1pub_sub/__init__.py -> /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub
+[0.761s] running install
+[0.764s] running install_lib
+[0.776s] creating /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub
+[0.776s] copying /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub/__init__.py -> /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub
+[0.776s] byte-compiling /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/__init__.py to __init__.cpython-312.pyc
+[0.776s] running install_data
+[0.776s] creating /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/ament_index
+[0.776s] creating /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/ament_index/resource_index
+[0.777s] creating /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/ament_index/resource_index/packages
+[0.777s] copying resource/1pub_sub -> /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/ament_index/resource_index/packages
+[0.777s] copying package.xml -> /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/1pub_sub
+[0.777s] running install_egg_info
+[0.789s] Copying ../../build/1pub_sub/1pub_sub.egg-info to /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub-0.0.0-py3.12.egg-info
+[0.789s] running install_scripts
+[0.868s] writing list of installed files to '/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log'
+[0.884s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/src/1pub_sub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1pub_sub build --build-base /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build install --record /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log --install-scripts $base/lib/1pub_sub --single-version-externally-managed install_data

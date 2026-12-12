@@ -1,0 +1,1 @@
+/home/edu50/robot_navigation/colcon_ws/src/micro_ros_setup/scripts/flash_firmware.sh

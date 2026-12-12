@@ -1,0 +1,5 @@
+  File "/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/processor.py", line 20
+    msg = Int32MultiArray[]
+                          ^
+SyntaxError: invalid syntax
+

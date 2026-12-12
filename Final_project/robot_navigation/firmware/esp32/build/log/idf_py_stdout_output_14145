@@ -1,0 +1,117 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/edu50/.espressif/tools/python/v5.5.5/venv/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /home/edu50/robot_navigation/firmware/esp32
+-- Component directory /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_blockdev does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - ON
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+NOTICE: Dependencies lock doesn't exist, solving dependencies.
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+..NOTICE: Updating lock file at /home/edu50/robot_navigation/firmware/esp32/dependencies.lock
+NOTICE: Processing 2 dependencies:
+NOTICE: [1/2] micro-ros/micro_ros_espidf_component (24.0.0)
+NOTICE: [2/2] idf (5.5.5)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5 SoCs
+NOTICE: Skipping optional dependency: espressif/esp_hosted
+NOTICE: Skipping optional dependency: espressif/esp_wifi_remote
+-- Project sdkconfig file /home/edu50/robot_navigation/firmware/esp32/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- USING O3
+-- App "hello_world" version: 1
+-- Adding linker script /home/edu50/robot_navigation/firmware/esp32/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /home/edu50/robot_navigation/firmware/esp32/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-reent-funcs.ld
+-- Adding linker script /home/edu50/.espressif/v5.5.5/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Using Micro XRCE-DDS middleware
+rm -f /home/edu50/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/esp32_toolchain.cmake; \
+cat /home/edu50/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/esp32_toolchain.cmake.in | \
+	sed "s/@CMAKE_C_COMPILER@/\/home\/edu50\/.espressif\/tools\/xtensa-esp-elf\/esp-14.2.0_20260121\/xtensa-esp-elf\/bin\/xtensa-esp32-elf-gcc/g" | \
+	sed "s/@CMAKE_CXX_COMPILER@/\/home\/edu50\/.espressif\/tools\/xtensa-esp-elf\/esp-14.2.0_20260121\/xtensa-esp-elf\/bin\/xtensa-esp32-elf-g++/g" | \
+	sed "s/@IDF_TARGET@/esp32/g" | \
+	sed "s/@IDF_PATH@/\/home\/edu50\/.espressif\/v5.5.5\/esp-idf/g" | \
+	sed "s/@BUILD_CONFIG_DIR@/\/home\/edu50\/robot_navigation\/firmware\/esp32\/build\/config/g" \
+	> /home/edu50/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/esp32_toolchain.cmake
+rm -rf micro_ros_dev; \
+mkdir micro_ros_dev; cd micro_ros_dev; \
+git clone -b jazzy https://github.com/ament/ament_cmake src/ament_cmake; \
+git clone -b jazzy https://github.com/ament/ament_lint src/ament_lint; \
+git clone -b jazzy https://github.com/ament/ament_package src/ament_package; \
+git clone -b jazzy https://github.com/ament/googletest src/googletest; \
+git clone -b jazzy https://github.com/ros2/ament_cmake_ros src/ament_cmake_ros; \
+git clone -b jazzy https://github.com/ament/ament_index src/ament_index; \
+colcon build --cmake-args -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=gcc;
+rm -rf micro_ros_src; \
+mkdir micro_ros_src; cd micro_ros_src; \
+if [ "microxrcedds" = "embeddedrtps" ]; then \
+	git clone -b main https://github.com/micro-ROS/embeddedRTPS src/embeddedRTPS; \
+	git clone -b main https://github.com/micro-ROS/rmw_embeddedrtps src/rmw_embeddedrtps; \
+else \
+	git clone -b ros2 https://github.com/eProsima/Micro-XRCE-DDS-Client src/Micro-XRCE-DDS-Client; \
+	git clone -b jazzy https://github.com/micro-ROS/rmw_microxrcedds src/rmw_microxrcedds; \
+fi; \
+git clone -b ros2 https://github.com/eProsima/micro-CDR src/micro-CDR; \
+git clone -b jazzy https://github.com/micro-ROS/rcl src/rcl; \
+git clone -b jazzy https://github.com/ros2/rclc src/rclc; \
+git clone -b jazzy https://github.com/micro-ROS/rcutils src/rcutils; \
+git clone -b jazzy https://github.com/micro-ROS/micro_ros_msgs src/micro_ros_msgs; \
+git clone -b jazzy https://github.com/micro-ROS/rosidl_typesupport src/rosidl_typesupport; \
+git clone -b jazzy https://github.com/micro-ROS/rosidl_typesupport_microxrcedds src/rosidl_typesupport_microxrcedds; \
+git clone -b jazzy https://github.com/ros2/rosidl src/rosidl; \
+git clone -b jazzy https://github.com/ros2/rosidl_dynamic_typesupport src/rosidl_dynamic_typesupport; \
+git clone -b jazzy https://github.com/ros2/rmw src/rmw; \
+git clone -b jazzy https://github.com/ros2/rcl_interfaces src/rcl_interfaces; \
+git clone -b jazzy https://github.com/ros2/rosidl_defaults src/rosidl_defaults; \
+git clone -b jazzy https://github.com/ros2/unique_identifier_msgs src/unique_identifier_msgs; \
+git clone -b jazzy https://github.com/ros2/common_interfaces src/common_interfaces; \
+git clone -b jazzy https://github.com/ros2/example_interfaces src/example_interfaces; \
+git clone -b jazzy https://github.com/ros2/test_interface_files src/test_interface_files; \
+git clone -b jazzy https://github.com/ros2/rmw_implementation src/rmw_implementation; \
+git clone -b jazzy https://github.com/ros2/rcl_logging src/rcl_logging; \
+git clone -b jazzy https://github.com/ros2/ros2_tracing src/ros2_tracing; \
+git clone -b jazzy https://github.com/micro-ROS/micro_ros_utilities src/micro_ros_utilities; \
+git clone -b jazzy https://github.com/ros2/rosidl_core src/rosidl_core; \
+    touch src/rosidl/rosidl_typesupport_introspection_cpp/COLCON_IGNORE; \
+    touch src/rcl_logging/rcl_logging_log4cxx/COLCON_IGNORE; \
+    touch src/rcl_logging/rcl_logging_spdlog/COLCON_IGNORE; \
+    touch src/rclc/rclc_examples/COLCON_IGNORE; \
+touch src/rcl/rcl_yaml_param_parser/COLCON_IGNORE; \
+touch src/ros2_tracing/test_tracetools/COLCON_IGNORE; \
+touch src/ros2_tracing/lttngpy/COLCON_IGNORE; \
+cp -rfL /home/edu50/robot_navigation/firmware/esp32/managed_components/micro-ros__micro_ros_espidf_component/extra_packages src/extra_packages || :; \
+test -f src/extra_packages/extra_packages.repos && cd src/extra_packages && vcs import --input extra_packages.repos || :;
+Starting >>> ament_package
+Starting >>> ament_lint
+Starting >>> ament_pycodestyle
+Starting >>> gtest_vendor
+Finished <<< gtest_vendor [0.45s]
+Starting >>> gmock_vendor
+Finished <<< gmock_vendor [0.06s]
+Finished <<< ament_pycodestyle [0.93s]
+Starting >>> ament_pyflakes
+Finished <<< ament_lint [0.94s]
+Finished <<< ament_package [0.94s]
+Starting >>> ament_cmake_core
+Starting >>> ament_flake8
+Aborted  <<< ament_flake8 [0.49s]
+Aborted  <<< ament_pyflakes [0.50s]
+
+Summary: 5 packages finished [1.60s]
+  1 package failed: ament_cmake_core
+  2 packages aborted: ament_flake8 ament_pyflakes
+  3 packages had stderr output: ament_cmake_core gmock_vendor gtest_vendor
+  53 packages not processed
+-- Configuring incomplete, errors occurred!

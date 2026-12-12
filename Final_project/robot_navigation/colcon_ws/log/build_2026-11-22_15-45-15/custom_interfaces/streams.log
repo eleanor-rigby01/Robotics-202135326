@@ -1,0 +1,66 @@
+[0.011s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu50/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu50/robot_navigation/colcon_ws/install/custom_interfaces
+[0.021s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.183s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_uninstall_target-extras.cmake:40 (add_custom_target):
+[0.183s]   The target name "{custom_interfaces}_uninstall" is reserved or not valid
+[0.183s]   for certain CMake features, such as generator expressions, and may result
+[0.183s]   in undefined behavior.
+[0.183s] Call Stack (most recent call first):
+[0.184s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[0.184s]   /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[0.184s]   /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)
+[0.184s]   CMakeLists.txt:4 (find_package)
+[0.184s] 
+[0.184s] [0m
+[0.187s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.189s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.213s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.233s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.432s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):
+[0.432s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name
+[0.432s]   {custom_interfaces} --arguments-file
+[0.432s]   /home/edu50/robot_navigation/colcon_ws/build/custom_interfaces/rosidl_adapter__arguments__{custom_interfaces}.json
+[0.432s]   --output-dir
+[0.432s]   /home/edu50/robot_navigation/colcon_ws/build/custom_interfaces/rosidl_adapter/{custom_interfaces}
+[0.432s]   --output-file
+[0.432s]   /home/edu50/robot_navigation/colcon_ws/build/custom_interfaces/rosidl_adapter/{custom_interfaces}.idls)
+[0.432s]   returned error code 1:
+[0.432s] 
+[0.433s]   Error processing 'in64 my_num' of '{custom_interfaces}/Num':
+[0.433s]   ''{custom_interfaces}' is an invalid package name.  It should have the
+[0.433s]   pattern '^(?!.*__)(?!.*_$)[a-z][a-z0-9_]*$''
+[0.433s] 
+[0.433s]   Traceback (most recent call last):
+[0.433s] 
+[0.433s]     File "<frozen runpy>", line 198, in _run_module_as_main
+[0.433s]     File "<frozen runpy>", line 88, in _run_code
+[0.433s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.433s]       sys.exit(main())
+[0.433s]                ^^^^^^
+[0.434s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main
+[0.434s]       abs_idl_file = convert_to_idl(
+[0.434s]                      ^^^^^^^^^^^^^^^
+[0.434s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 19, in convert_to_idl
+[0.434s]       return convert_msg_to_idl(
+[0.434s]              ^^^^^^^^^^^^^^^^^^^
+[0.434s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/msg/__init__.py", line 28, in convert_msg_to_idl
+[0.434s]       msg = parse_message_string(package_name, input_file.stem, content)
+[0.434s]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0.434s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 521, in parse_message_string
+[0.434s]       Type(type_string, context_package_name=pkg_name),
+[0.434s]       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0.435s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 278, in __init__
+[0.435s]       super(Type, self).__init__(
+[0.435s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 202, in __init__
+[0.435s]       raise InvalidResourceName(
+[0.435s] 
+[0.435s]   rosidl_adapter.parser.InvalidResourceName: '{custom_interfaces}' is an
+[0.435s]   invalid package name.  It should have the pattern
+[0.435s]   '^(?!.*__)(?!.*_$)[a-z][a-z0-9_]*$'
+[0.435s] 
+[0.435s] Call Stack (most recent call first):
+[0.435s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)
+[0.435s]   CMakeLists.txt:7 (rosidl_generate_interfaces)
+[0.436s] 
+[0.436s] [0m
+[0.436s] -- Configuring incomplete, errors occurred!
+[0.437s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/build/custom_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu50/robot_navigation/colcon_ws/src/custom_interfaces -DCMAKE_INSTALL_PREFIX=/home/edu50/robot_navigation/colcon_ws/install/custom_interfaces

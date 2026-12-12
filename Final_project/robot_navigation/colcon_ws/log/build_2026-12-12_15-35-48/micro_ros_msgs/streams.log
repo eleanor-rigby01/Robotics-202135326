@@ -1,0 +1,311 @@
+[0.008s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu50/robot_navigation/colcon_ws/src/uros/micro_ros_msgs -DUAGENT_BUILD_EXECUTABLE=OFF -DUAGENT_P2P_PROFILE=OFF --no-warn-unused-cli -DCMAKE_INSTALL_PREFIX=/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs
+[0.018s] Not searching for unused variables given on the command line.
+[0.063s] -- The C compiler identification is GNU 13.3.0
+[0.121s] -- The CXX compiler identification is GNU 13.3.0
+[0.139s] -- Detecting C compiler ABI info
+[0.304s] -- Detecting C compiler ABI info - done
+[0.317s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.317s] -- Detecting C compile features
+[0.317s] -- Detecting C compile features - done
+[0.325s] -- Detecting CXX compiler ABI info
+[0.486s] -- Detecting CXX compiler ABI info - done
+[0.492s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.492s] -- Detecting CXX compile features
+[0.493s] -- Detecting CXX compile features - done
+[0.496s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.619s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.727s] -- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.739s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.795s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.844s] -- Found rosidl_adapter: 4.6.10 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.848s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.429s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.861s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.469s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.478s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.621s] -- Found PythonExtra: /usr/bin/python3  
+[3.074s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.142s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.146s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.154s] -- Added test 'lint_cmake' to check CMake code style
+[3.158s] -- Added test 'xmllint' to check XML markup files
+[3.163s] -- Configuring done (3.1s)
+[3.184s] -- Generating done (0.0s)
+[3.191s] -- Build files have been written to: /home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs
+[3.197s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/edu50/robot_navigation/colcon_ws/src/uros/micro_ros_msgs -DUAGENT_BUILD_EXECUTABLE=OFF -DUAGENT_P2P_PROFILE=OFF --no-warn-unused-cli -DCMAKE_INSTALL_PREFIX=/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs
+[3.197s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs -- -j16 -l16
+[3.250s] [  1%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.252s] [  3%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.253s] [  3%] Built target ament_cmake_python_copy_micro_ros_msgs
+[3.407s] running egg_info
+[3.407s] creating micro_ros_msgs.egg-info
+[3.419s] writing micro_ros_msgs.egg-info/PKG-INFO
+[3.419s] writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
+[3.420s] writing top-level names to micro_ros_msgs.egg-info/top_level.txt
+[3.420s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.427s] [  3%] Built target micro_ros_msgs__rosidl_generator_type_description
+[3.433s] [  5%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.441s] [  5%] Built target micro_ros_msgs__rs
+[3.441s] [  7%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.456s] reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.456s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[3.475s] [  7%] Built target ament_cmake_python_build_micro_ros_msgs_egg
+[3.656s] [  7%] Built target micro_ros_msgs__cpp
+[3.689s] [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o[0m
+[3.689s] [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__type_support.c.o[0m
+[3.689s] [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__description.c.o[0m
+[3.689s] [ 14%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o[0m
+[3.690s] [ 16%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__description.c.o[0m
+[3.690s] [ 18%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o[0m
+[3.694s] [ 20%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__type_support.c.o[0m
+[3.694s] [ 21%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__description.c.o[0m
+[3.695s] [ 23%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__type_support.c.o[0m
+[3.754s] [ 25%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so[0m
+[3.791s] [ 25%] Built target micro_ros_msgs__rosidl_generator_c
+[3.804s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.804s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.804s] [ 30%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.804s] [ 32%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.809s] [ 34%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.812s] [ 36%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.011s] [ 38%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[4.014s] [ 41%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[4.014s] [ 41%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[4.017s] [ 43%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/node__type_support.cpp.o[0m
+[4.018s] [ 45%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/entity__type_support.cpp.o[0m
+[4.018s] [ 47%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/graph__type_support.cpp.o[0m
+[4.019s] [ 49%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/graph__type_support.cpp.o[0m
+[4.020s] [ 52%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/node__type_support.cpp.o[0m
+[4.020s] [ 52%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/entity__type_support.cpp.o[0m
+[4.023s] [ 54%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/graph__type_support.c.o[0m
+[4.023s] [ 56%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/node__type_support.c.o[0m
+[4.024s] [ 58%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/entity__type_support.c.o[0m
+[4.064s] [ 60%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.065s] [ 61%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_c.so[0m
+[4.065s] [ 65%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/node__type_support.cpp.o[0m
+[4.065s] [ 65%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/entity__type_support.cpp.o[0m
+[4.067s] [ 67%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/graph__type_support.cpp.o[0m
+[4.084s] [ 67%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c
+[4.084s] [ 72%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/node__type_support_c.cpp.o[0m
+[4.084s] [ 72%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/entity__type_support_c.cpp.o[0m
+[4.084s] [ 72%] [32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/graph__type_support_c.cpp.o[0m
+[4.095s] [ 72%] Built target micro_ros_msgs__rosidl_typesupport_c
+[4.294s] [ 74%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_cpp.so[0m
+[4.321s] [ 74%] Built target micro_ros_msgs__rosidl_typesupport_cpp
+[4.444s] [ 76%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[4.454s] [ 78%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[4.502s] [ 78%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp
+[4.510s] [ 78%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+[4.534s] [ 80%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.608s] [ 80%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+[4.625s] [ 80%] Built target micro_ros_msgs
+[4.659s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[4.965s] [ 81%] Built target micro_ros_msgs__py
+[4.994s] [ 83%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o[0m
+[4.996s] [ 85%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c.o[0m
+[4.997s] [ 87%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_graph_s.c.o[0m
+[5.088s] [ 89%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_py.so[0m
+[5.125s] [ 89%] Built target micro_ros_msgs__rosidl_generator_py
+[5.141s] [ 90%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.142s] [ 92%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.144s] [ 94%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[5.212s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[5.215s] [100%] [32m[1mLinking C shared module rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so[0m
+[5.215s] [100%] [32m[1mLinking C shared module rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[5.231s] [100%] Built target micro_ros_msgs_s__rosidl_typesupport_introspection_c
+[5.243s] [100%] Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c
+[5.244s] [100%] Built target micro_ros_msgs_s__rosidl_typesupport_c
+[5.255s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs -- -j16 -l16
+[5.263s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs
+[5.271s] -- Install configuration: ""
+[5.271s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs
+[5.271s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.json
+[5.271s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.json
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.json
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__description.c
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.c
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h
+[5.272s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__description.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__description.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so
+[5.273s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so" to ""
+[5.273s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.273s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.273s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.273s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so
+[5.274s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so
+[5.274s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so" to ""
+[5.274s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so
+[5.274s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so" to ""
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.274s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp
+[5.275s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp
+[5.275s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.275s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.275s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.275s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/dds_fastrtps
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so
+[5.276s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.276s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[5.276s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[5.276s] -- Up-to-date: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.cpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.cpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.cpp
+[5.276s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so
+[5.276s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so
+[5.277s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so" to ""
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/dependency_links.txt
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/PKG-INFO
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/top_level.txt
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/SOURCES.txt
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_node_s.c
+[5.277s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_node.py
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_entity_s.c
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_graph_s.c
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/__init__.py
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_graph.py
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_entity.py
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/__init__.py
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so
+[5.278s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.319s] Listing '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs'...
+[5.319s] Compiling '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/__init__.py'...
+[5.319s] Listing '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg'...
+[5.319s] Compiling '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/__init__.py'...
+[5.319s] Compiling '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_entity.py'...
+[5.319s] Compiling '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_graph.py'...
+[5.319s] Compiling '/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_node.py'...
+[5.323s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so
+[5.323s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.323s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so
+[5.324s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so
+[5.324s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so" to ""
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so
+[5.324s] -- Set non-toolchain portion of runtime path of "/home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so" to ""
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/Cargo.toml
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/build.rs
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg.rs
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg/rmw.rs
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/lib.rs
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg
+[5.324s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake
+[5.325s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake
+[5.326s] -- Installing: /home/edu50/robot_navigation/colcon_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.xml
+[5.328s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/9_navigation:/home/edu50/robot_navigation/colcon_ws/install/8_custom_config:/home/edu50/robot_navigation/colcon_ws/install/7_sensor_fusion:/home/edu50/robot_navigation/colcon_ws/install/6_gazebo:/home/edu50/robot_navigation/colcon_ws/install/5_slam:/home/edu50/robot_navigation/colcon_ws/install/4_transform:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/install/10_costmap:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/edu50/robot_navigation/colcon_ws/build/micro_ros_msgs

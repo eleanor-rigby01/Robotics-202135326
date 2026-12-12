@@ -1,0 +1,3 @@
+
+exec /opt/groot2/groot2.AppImage "$@"
+

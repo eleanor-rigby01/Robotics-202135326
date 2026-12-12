@@ -1,0 +1,27 @@
+[1.199s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/src/1pub_sub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1pub_sub build --build-base /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build install --record /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log --install-scripts $base/lib/1pub_sub --single-version-externally-managed install_data
+[1.378s] running egg_info
+[1.390s] writing ../../build/1pub_sub/1pub_sub.egg-info/PKG-INFO
+[1.390s] writing dependency_links to ../../build/1pub_sub/1pub_sub.egg-info/dependency_links.txt
+[1.390s] writing entry points to ../../build/1pub_sub/1pub_sub.egg-info/entry_points.txt
+[1.391s] writing requirements to ../../build/1pub_sub/1pub_sub.egg-info/requires.txt
+[1.391s] writing top-level names to ../../build/1pub_sub/1pub_sub.egg-info/top_level.txt
+[1.443s] reading manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[1.444s] writing manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[1.444s] running build
+[1.444s] running build_py
+[1.444s] running install
+[1.449s] running install_lib
+[1.461s] byte-compiling /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/processor.py to processor.cpython-312.pyc
+[1.462s]   File "/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/processor.py", line 20
+[1.462s]     msg = Int32MultiArray[]
+[1.462s]                           ^
+[1.462s] SyntaxError: invalid syntax
+[1.462s] 
+[1.462s] running install_data
+[1.462s] running install_egg_info
+[1.475s] removing '/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub-0.0.0-py3.12.egg-info' (and everything under it)
+[1.475s] Copying ../../build/1pub_sub/1pub_sub.egg-info to /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub-0.0.0-py3.12.egg-info
+[1.475s] running install_scripts
+[1.560s] Installing listner script to /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/1pub_sub
+[1.560s] Installing talker script to /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/1pub_sub
+[1.560s] writing list of installed files to '/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log'

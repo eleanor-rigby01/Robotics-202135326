@@ -1,0 +1,25 @@
+[0.047s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/build/custom_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/edu50/robot_navigation/colcon_ws/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/install/3_lidar:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub:/home/edu50/robot_navigation/colcon_ws/src/install/2_srvmsg:/home/edu50/robot_navigation/colcon_ws/src/install/1pub_sub:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/edu50/robot_navigation/colcon_ws/build/custom_interfaces -- -j16 -l16
+[0.274s] [  1%] Built target custom_interfaces__rosidl_generator_type_description
+[0.274s] [  3%] Built target custom_interfaces__rs
+[0.274s] [  3%] Built target ament_cmake_python_copy_custom_interfaces
+[0.274s] [ 24%] Built target custom_interfaces__rosidl_generator_c
+[0.274s] [ 26%] Built target custom_interfaces__cpp
+[0.274s] [ 44%] Built target custom_interfaces__rosidl_typesupport_c
+[0.274s] [ 44%] Built target custom_interfaces__rosidl_typesupport_introspection_c
+[0.274s] [ 61%] Built target custom_interfaces__rosidl_typesupport_fastrtps_c
+[0.274s] [ 63%] Built target custom_interfaces__rosidl_typesupport_cpp
+[0.274s] [ 81%] Built target custom_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.274s] [ 81%] Built target custom_interfaces__rosidl_typesupport_introspection_cpp
+[0.274s] [ 81%] Built target custom_interfaces
+[0.274s] [ 83%] Built target custom_interfaces__py
+[0.274s] [ 90%] Built target custom_interfaces__rosidl_generator_py
+[0.274s] [ 93%] Built target custom_interfaces_s__rosidl_typesupport_fastrtps_c
+[0.274s] [ 96%] Built target custom_interfaces_s__rosidl_typesupport_c
+[0.274s] [100%] Built target custom_interfaces_s__rosidl_typesupport_introspection_c
+[0.296s] running egg_info
+[0.317s] writing custom_interfaces.egg-info/PKG-INFO
+[0.317s] writing dependency_links to custom_interfaces.egg-info/dependency_links.txt
+[0.317s] writing top-level names to custom_interfaces.egg-info/top_level.txt
+[0.362s] reading manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[0.362s] writing manifest file 'custom_interfaces.egg-info/SOURCES.txt'
+[0.385s] [100%] Built target ament_cmake_python_build_custom_interfaces_egg

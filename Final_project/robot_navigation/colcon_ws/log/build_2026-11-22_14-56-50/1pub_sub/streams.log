@@ -1,0 +1,23 @@
+[0.509s] Invoking command in '/home/edu50/robot_navigation/colcon_ws/src/1pub_sub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1pub_sub build --build-base /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build install --record /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log --install-scripts $base/lib/1pub_sub --single-version-externally-managed install_data
+[0.677s] running egg_info
+[0.688s] writing ../../build/1pub_sub/1pub_sub.egg-info/PKG-INFO
+[0.688s] writing dependency_links to ../../build/1pub_sub/1pub_sub.egg-info/dependency_links.txt
+[0.689s] writing entry points to ../../build/1pub_sub/1pub_sub.egg-info/entry_points.txt
+[0.689s] writing requirements to ../../build/1pub_sub/1pub_sub.egg-info/requires.txt
+[0.689s] writing top-level names to ../../build/1pub_sub/1pub_sub.egg-info/top_level.txt
+[0.711s] reading manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[0.712s] writing manifest file '../../build/1pub_sub/1pub_sub.egg-info/SOURCES.txt'
+[0.712s] running build
+[0.712s] running build_py
+[0.712s] copying 1pub_sub/publisher.py -> /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub
+[0.712s] copying 1pub_sub/subscriber.py -> /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub
+[0.712s] running install
+[0.716s] running install_lib
+[0.728s] copying /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub/publisher.py -> /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub
+[0.728s] copying /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build/lib/1pub_sub/subscriber.py -> /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub
+[0.728s] byte-compiling /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/publisher.py to publisher.cpython-312.pyc
+[0.729s] byte-compiling /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages/1pub_sub/subscriber.py to subscriber.cpython-312.pyc
+[0.729s] running install_data
+[0.729s] creating /home/edu50/robot_navigation/colcon_ws/install/1pub_sub/share/1pub_sub/launch
+[0.729s] error: can't copy 'launch/my_location.lauch.py': doesn't exist or not a regular file
+[0.742s] Invoked command in '/home/edu50/robot_navigation/colcon_ws/src/1pub_sub' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/edu50/robot_navigation/colcon_ws/build/1pub_sub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/edu50/robot_navigation/colcon_ws/install/1pub_sub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/1pub_sub build --build-base /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/build install --record /home/edu50/robot_navigation/colcon_ws/build/1pub_sub/install.log --install-scripts $base/lib/1pub_sub --single-version-externally-managed install_data
