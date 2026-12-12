@@ -69,6 +69,13 @@ def generate_launch_description():
         condition=IfCondition(use_namespace),
     )
 
+    params_file = ReplaceString(
+        source_file=params_file,
+        replacements={
+            '<bt_directory>': os.path.join(bringup_dir2, 'behaviors_tree', 'edit'),
+        },
+    )
+
     configured_params = ParameterFile(
         RewrittenYaml(
             source_file=params_file,

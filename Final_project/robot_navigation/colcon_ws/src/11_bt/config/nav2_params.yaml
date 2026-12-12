@@ -56,8 +56,8 @@ bt_navigator:
     # nav2_bt_navigator/navigate_to_pose_w_replanning_and_recovery.xml
     # nav2_bt_navigator/navigate_through_poses_w_replanning_and_recovery.xml
     # They can be set here or via a RewrittenYaml remap from a parent launch file to Nav2.
-    default_nav_to_pose_bt_xml: "$HOME/robot_navigation/colcon_ws/src/11_bt/behavior_trees/edit/nav_to.xml"
-    default_nav_through_poses_bt_xml: "$HOME/robot_navigation/colcon_ws/src/11_bt/behavior_trees/edit/nav_thru.xml"
+    default_nav_to_pose_bt_xml: "<bt_directory>/nav_to.xml"
+    default_nav_through_poses_bt_xml: "<bt_directory>/nav_thru.xml"
 
     # plugin_lib_names is used to add custom BT plugins to the executor (vector of strings).
     # Built-in plugins are added automatically

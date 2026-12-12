@@ -1,11 +1,16 @@
 #include <unistd.h>
-#include <inttypes.h>
+#include <algorithm>
+#include <cmath>
 
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "freertos/queue.h"
 
 #include "esp_err.h"
 #include "esp_log.h"
+#include "esp_random.h"
+#include "esp_timer.h"
+#include "driver/gpio.h"
 
 #include <uros_network_interfaces.h>
 
@@ -13,7 +18,11 @@
 #include <rclc/rclc.h>
 #include <rclc/executor.h>
 
-#include <std_msgs/msg/int32.h>
+#include <geometry_msgs/msg/twist.h>
+#include <std_msgs/msg/int32_multi_array.h>
+#include <std_msgs/msg/u_int16_multi_array.h>
+#include "lidar_scan.hpp"
+#include "motor_pwm.hpp"
 
 #include <rmw_microros/rmw_microros.h>
 
@@ -21,11 +30,64 @@
 namespace
 {
 
-rcl_publisher_t publisher;
+rcl_publisher_t wheel_ticks_publisher = rcl_get_zero_initialized_publisher();
+rcl_publisher_t scan_publisher = rcl_get_zero_initialized_publisher();
+std_msgs__msg__UInt16MultiArray scan_message{};
+uint16_t scan_mm[LIDAR_BINS]{};
 rcl_subscription_t command_subscriber;
 
-std_msgs__msg__Int32 publish_message;
-std_msgs__msg__Int32 command_message;
+std_msgs__msg__Int32MultiArray wheel_ticks_message{};
+int32_t wheel_ticks_data[4]{};
+
+struct WheelEncoder {
+    gpio_num_t channel_a;
+    gpio_num_t channel_b;
+    uint8_t previous;
+    uint32_t count;
+};
+
+// Rear left and rear right pins from the classroom PCB guide.
+WheelEncoder left_encoder{GPIO_NUM_18, GPIO_NUM_13, 0, 0};
+WheelEncoder right_encoder{GPIO_NUM_33, GPIO_NUM_32, 0, 0};
+portMUX_TYPE encoder_lock = portMUX_INITIALIZER_UNLOCKED;
+constexpr int8_t QUADRATURE_STEP[16] = {
+     0, -1,  1,  0,
+     1,  0,  0, -1,
+    -1,  0,  0,  1,
+     0,  1, -1,  0,
+};
+
+uint8_t read_encoder(const WheelEncoder &encoder)
+{
+    return (gpio_get_level(encoder.channel_a) << 1) | gpio_get_level(encoder.channel_b);
+}
+
+void encoder_edge(void *arg)
+{
+    auto &encoder = *static_cast<WheelEncoder *>(arg);
+    portENTER_CRITICAL_ISR(&encoder_lock);
+    const auto state = read_encoder(encoder);
+    encoder.count += QUADRATURE_STEP[4 * encoder.previous + state];
+    encoder.previous = state;
+    portEXIT_CRITICAL_ISR(&encoder_lock);
+}
+
+void init_encoder(WheelEncoder &encoder)
+{
+    gpio_config_t config{};
+    config.pin_bit_mask = (1ULL << encoder.channel_a) | (1ULL << encoder.channel_b);
+    config.mode = GPIO_MODE_INPUT;
+    config.intr_type = GPIO_INTR_DISABLE;
+    ESP_ERROR_CHECK(gpio_config(&config));
+    encoder.previous = read_encoder(encoder);
+    ESP_ERROR_CHECK(gpio_isr_handler_add(encoder.channel_a, encoder_edge, &encoder));
+    ESP_ERROR_CHECK(gpio_isr_handler_add(encoder.channel_b, encoder_edge, &encoder));
+    ESP_ERROR_CHECK(gpio_set_intr_type(encoder.channel_a, GPIO_INTR_ANYEDGE));
+    ESP_ERROR_CHECK(gpio_set_intr_type(encoder.channel_b, GPIO_INTR_ANYEDGE));
+}
+geometry_msgs__msg__Twist command_message{};
+struct DriveCommand { int left; int right; int64_t received_us; };
+QueueHandle_t drive_commands;
 
 constexpr char TAG[] = "micro_ros";
 constexpr size_t ROS_DOMAIN_ID = 4;
@@ -69,61 +131,66 @@ constexpr size_t ROS_DOMAIN_ID = 4;
     } while (0)
 
 
-/**
- * @brief ROS timer 만료 시 호출되는 callback 함수.
- *
- * executor가 timer의 주기가 만료된 것을 감지하면 이 함수를 호출한다.
- * 현재 message를 publisher를 통해 publish한 뒤 message.data를 1 증가시킨다.
- *
- * publish에 실패하더라도 RCSOFTCHECK를 사용하므로
- * 현재 FreeRTOS task를 종료하지 않고 계속 실행한다.
- *
- * @param timer          callback을 발생시킨 ROS timer 객체의 포인터
- * @param last_call_time 이전 callback 호출과 관련된 시간 정보(ns).
- */
-void timer_callback(
-    rcl_timer_t *timer,
-    int64_t last_call_time)
+// Send a coherent sample: [boot ID, MCU milliseconds, left count, right count].
+void timer_callback(rcl_timer_t *timer, int64_t)
 {
-    (void)last_call_time;
-
     if (timer == nullptr) {
         return;
     }
 
-    RCSOFTCHECK(
-        rcl_publish(
-            &publisher,        // message를 전송할 publisher
-            &publish_message,  // 전송할 ROS message
-            nullptr)           // 별도의 RMW publisher allocation 정보 사용하지 않음
-        );
+    portENTER_CRITICAL(&encoder_lock);
+    wheel_ticks_data[1] = static_cast<int32_t>(esp_timer_get_time() / 1000);
+    wheel_ticks_data[2] = static_cast<int32_t>(left_encoder.count);
+    wheel_ticks_data[3] = static_cast<int32_t>(right_encoder.count);
+    portEXIT_CRITICAL(&encoder_lock);
 
-    ++publish_message.data;
+    RCSOFTCHECK(rcl_publish(&wheel_ticks_publisher, &wheel_ticks_message, nullptr));
+    if (take_lidar_scan(scan_mm)) {
+        RCSOFTCHECK(rcl_publish(&scan_publisher, &scan_message, nullptr));
+    }
 }
 
 
-/**
- * @brief subscription으로 수신한 Int32 메시지를 처리하는 callback 함수.
- *
- * executor가 subscription에서 새 메시지를 수신하면 이 함수를 호출한다.
- * 전달받은 generic pointer를 std_msgs/msg/Int32 메시지 타입의 포인터로
- * 변환한 뒤, 수신한 data 값을 로그로 출력한다.
- *
- * @param msg_in 수신한 ROS 메시지를 가리키는 포인터.
- */
+// Start above the motor deadband. Calibrate duty and wheel speed on the robot.
+int wheel_pwm(double speed)
+{
+    if (std::abs(speed) < 0.005) return 0;
+    constexpr int minimum_duty = 55;
+    constexpr int maximum_duty = 120;
+    const double fraction = std::min(1.0, std::abs(speed) / 0.18);
+    return int(std::copysign(std::lround(minimum_duty + fraction * (maximum_duty - minimum_duty)), speed));
+}
+
 void command_callback(const void *msg_in)
 {
-    if (msg_in == nullptr) {
-        return;
+    const auto &twist = *static_cast<const geometry_msgs__msg__Twist *>(msg_in);
+    DriveCommand command{0, 0, esp_timer_get_time()};
+    if (std::isfinite(twist.linear.x) && std::isfinite(twist.angular.z)) {
+        constexpr double half_track = 0.145 / 2.0;
+        const double forward = std::clamp(twist.linear.x, -0.05, 0.12);
+        const double turn = forward < 0.0 ? 0.0 : std::clamp(twist.angular.z, -0.6, 0.6);
+        command.left = wheel_pwm(forward - turn * half_track);
+        command.right = wheel_pwm(forward + turn * half_track);
     }
+    xQueueOverwrite(drive_commands, &command);
+}
 
-    const auto *received_message =
-        static_cast<const std_msgs__msg__Int32 *>(msg_in);
-
-    ESP_LOGI(
-        TAG,                              // 로그 메시지에 표시할 tag
-        "Received /esp32/cmd: %" PRId32,  // int32_t 값을 10진수로 출력
-        received_message->data);          // 실제로 출력할 std_msgs.msg.Int32 값
+void motor_task(void *)
+{
+    constexpr int64_t timeout_us = 400000;
+    DriveCommand command{};
+    int applied_left = 0;
+    int applied_right = 0;
+    while (true) {
+        DriveCommand next{};
+        if (xQueueReceive(drive_commands, &next, pdMS_TO_TICKS(20))) command = next;
+        if (esp_timer_get_time() - command.received_us >= timeout_us) command = {};
+        if (command.left != applied_left || command.right != applied_right) {
+            drive(command.left, command.right);
+            applied_left = command.left;
+            applied_right = command.right;
+        }
+    }
 }
 
 
@@ -197,35 +264,42 @@ void micro_ros_task(void *argument)
             "",                     // 노드 namespace
             &support));
 
-    // Publisher 생성 (std_msgs.msg.Int32 메세지 타입)
-    RCCHECK(
-        rclc_publisher_init_default(
-            &publisher,
-            &node,
-            ROSIDL_GET_MSG_TYPE_SUPPORT(
-                std_msgs,
-                msg,
-                Int32),
-            "esp32_int32"));   // publish할 topic 이름
-    
+    RCCHECK(rclc_publisher_init_best_effort(
+        &wheel_ticks_publisher,
+        &node,
+        ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, Int32MultiArray),
+        "hardware/wheel_ticks"));
+
+    RCCHECK(rclc_publisher_init_best_effort(
+        &scan_publisher,
+        &node,
+        ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, UInt16MultiArray),
+        "hardware/scan_mm"));
+    scan_message.data.data = scan_mm;
+    scan_message.data.size = scan_message.data.capacity = LIDAR_BINS;
+
+    wheel_ticks_data[0] = static_cast<int32_t>(esp_random() & 0x7fffffffU);
+    wheel_ticks_message.data.data = wheel_ticks_data;
+    wheel_ticks_message.data.size = sizeof(wheel_ticks_data) / sizeof(wheel_ticks_data[0]);
+    wheel_ticks_message.data.capacity = wheel_ticks_message.data.size;
+
     // Subscriber 생성
     RCCHECK(
         rclc_subscription_init_default(
             &command_subscriber,
             &node,
             ROSIDL_GET_MSG_TYPE_SUPPORT(
-                std_msgs,
+                geometry_msgs,
                 msg,
-                Int32),
-            "esp32/cmd"));   // subscribe할 topic 이름
+                Twist),
+            "cmd_vel"));
 
     // ROS timer 객체
     rcl_timer_t timer;
 
-    // timer의 주기(1000ms)
-    constexpr unsigned int timer_period_ms = 1000;
+    constexpr unsigned int timer_period_ms = 50;
 
-    // 1초 주기의 ROS timer 생성 및 timer 만료 시 timer_callback이 호출되도록 등록
+    // Publish the encoder pair at 20 Hz.
     RCCHECK(
         rclc_timer_init_default(
             &timer,
@@ -261,14 +335,12 @@ void micro_ros_task(void *argument)
 
 
     // 초기 값 정의
-    publish_message.data = 0;
-    command_message.data = 0;
 
 
     // 로그 출력
     ESP_LOGI(TAG, "micro-ROS Node Initialized");
-    ESP_LOGI(TAG, "Publishing: /esp32_int32");
-    ESP_LOGI(TAG, "Subscribing: /esp32/cmd");
+    ESP_LOGI(TAG, "Publishing: /hardware/wheel_ticks");
+    ESP_LOGI(TAG, "Subscribing: /cmd_vel");
 
 
     // 등록된 ROS entity(timer 등)의 상태를 확인하고 실행 가능한 callback이 있으면 처리
@@ -286,6 +358,17 @@ void micro_ros_task(void *argument)
 
 extern "C" void app_main(void)
 {
+    motor_init();
+    stop_motors();
+    drive_commands = xQueueCreate(1, sizeof(DriveCommand));
+    ESP_ERROR_CHECK(drive_commands ? ESP_OK : ESP_ERR_NO_MEM);
+    ESP_ERROR_CHECK(xTaskCreate(motor_task, "drive", 3072, nullptr, 6, nullptr)
+                    == pdPASS ? ESP_OK : ESP_ERR_NO_MEM);
+    ESP_ERROR_CHECK(gpio_install_isr_service(0));
+    init_encoder(left_encoder);
+    init_encoder(right_encoder);
+    start_lidar();
+
     // Wi-Fi 네트워크 인터페이스를 초기화하고 연결
     ESP_ERROR_CHECK(
         uros_network_interface_initialize());

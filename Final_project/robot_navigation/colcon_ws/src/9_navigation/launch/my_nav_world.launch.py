@@ -20,10 +20,10 @@ import os
 
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
-from launch.actions import AppendEnvironmentVariable
+from launch.actions import AppendEnvironmentVariable, DeclareLaunchArgument
 from launch.actions import IncludeLaunchDescription
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import LaunchConfiguration
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 
 
 def generate_launch_description():
@@ -35,11 +35,11 @@ def generate_launch_description():
     x_pose = LaunchConfiguration('x_pose', default='-2.0')
     y_pose = LaunchConfiguration('y_pose', default='-0.5')
 
-    world = os.path.join(
+    world = PathJoinSubstitution([
         get_package_share_directory('6_gazebo'),
         'worlds',
-        'custom_world.world'
-    )
+        LaunchConfiguration('world'),
+    ])
 
     gzserver_cmd = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -81,6 +81,11 @@ def generate_launch_description():
     ld = LaunchDescription()
 
     # Add the commands to the launch description
+    ld.add_action(DeclareLaunchArgument(
+        'world',
+        default_value='custom_world.world',
+        choices=['custom_world.world', 'narrow_world.world'],
+    ))
     ld.add_action(gzserver_cmd)
     ld.add_action(gzclient_cmd)
     ld.add_action(spawn_turtlebot_cmd)
