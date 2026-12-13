@@ -1,3 +1,0 @@
-[console_scripts]
-listner = 1pub_sub.listener:main
-talker = 1pub_sub.talker:main
